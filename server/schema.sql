@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS clients (
   address TEXT,
   atRiskStatus BOOLEAN DEFAULT FALSE,
   atRiskDetails TEXT,
-  onboardingDate VARCHAR(255),
+  onboardingDate DATE,
   distributionAgreement VARCHAR(50),
   fund VARCHAR(255),
   strategy VARCHAR(255),
@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS clients (
   geography VARCHAR(255),
   client VARCHAR(255),
   clientLevel VARCHAR(50),
-  size VARCHAR(255),
-  probability VARCHAR(255),
-  probabilityAdjusted VARCHAR(255)
+  size INT,
+  probability TINYINT UNSIGNED,
+  probabilityAdjusted TINYINT UNSIGNED
 );
