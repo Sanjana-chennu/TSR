@@ -1,0 +1,5 @@
+{
+  "name": "TSR (Thakin Sales Reporting)",
+  "description": "A modern web application for salespeople to manage and track client information, replacing traditional spreadsheets with a unique, attractive, and efficient interface.",
+  "requestFramePermissions": []
+}
